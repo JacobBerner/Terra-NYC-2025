@@ -1,0 +1,3 @@
+0 Optimal Vigor
+1 Moderate Physiological Stress
+2 Severe Physiological Stress
